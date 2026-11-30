@@ -47,13 +47,13 @@ Here are some screenshots showcasing different parts of Code City.
 ![Architecture Visualization](./docs/screenshots/S4.png)
 
 ### 3D City View
-![3D City View] (docs\screenshots\city-view.png)
+![3D City View] (./docs/screenshots/city-view.png)
 
 ### Analytics Dashboard
-![Analytics Dashboard] (docs\screenshots\Analytics Dashboard.png)
+![Analytics Dashboard]  (./docs/screenshots/Analytics Dashboard.png)
 
 ### Architecture Visualization
-![Architecture View] (docs\screenshots\architecture.png)
+![Architecture View] (./docs/screenshotsarchitecture.png)
 
 
 
