@@ -37,9 +37,15 @@ Each file is represented as a building, folders form districts, and dependencies
 
 Here are some screenshots showcasing different parts of Code City.
 
-(docs\screenshots\S2.png)
-(docs\screenshots\S3.png)
-(docs\screenshots\S4.png)
+### 1. 3D City View
+![3D City View](./docs/screenshots/S2.png)
+
+### 2. Analytics Dashboard
+![Analytics Dashboard](./docs/screenshots/S3.png)
+
+### 3. Architecture Visualization
+![Architecture Visualization](./docs/screenshots/S4.png)
+
 ### 3D City View
 ![3D City View] (docs\screenshots\city-view.png)
 
