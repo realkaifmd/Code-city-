@@ -1,0 +1,2 @@
+# Persistence + background jobs (SQLite works out of the box with just this)
+sqlalchemy>=2.0.36

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; margin: 0; background: #05010f; color: #cfd8ff;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif; overflow: hidden; }
+.neon-text { background: linear-gradient(90deg, #22d3ee, #a855f7 60%, #ec4899); -webkit-background-clip: text;
+  background-clip: text; color: transparent; }
+.panel { background: rgba(10, 6, 30, 0.78); backdrop-filter: blur(10px); border: 1px solid rgba(139, 92, 246, 0.3); }
+.chip { border: 1px solid rgba(139, 92, 246, 0.4); border-radius: 6px; padding: 2px 8px; font-size: 12px; cursor: pointer; }
+.chip[data-on="true"] { background: rgba(34, 211, 238, 0.18); border-color: #22d3ee; color: #67e8f9; }
+.scroll { overflow: auto; scrollbar-width: thin; scrollbar-color: #4c1d95 transparent; }
+.city-label { color: #e0f2fe; font-size: 11px; white-space: nowrap; pointer-events: none;
+  text-shadow: 0 0 6px #22d3ee, 0 0 2px #000; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
