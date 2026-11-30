@@ -8,7 +8,7 @@ Each file is represented as a building, folders form districts, and dependencies
 
 ## 🚀 Project Preview
 
-![Code City Preview](C:\Users\HP\Desktop\code-city\docs\screenshots/homepage.png)
+![Code City Preview](docs\screenshots/homepage.png)
 
 ## ✨ Key Features
 
@@ -37,26 +37,19 @@ Each file is represented as a building, folders form districts, and dependencies
 
 Here are some screenshots showcasing different parts of Code City.
 
-(C:\Users\HP\Desktop\code-city\docs\screenshots\S2.png)
-(C:\Users\HP\Desktop\code-city\docs\screenshots\S3.png)
-(C:\Users\HP\Desktop\code-city\docs\screenshots\S4.png)
+(docs\screenshots\S2.png)
+(docs\screenshots\S3.png)
+(docs\screenshots\S4.png)
 ### 3D City View
-![3D City View] (C:\Users\HP\Desktop\code-city\docs\screenshots\city-view.png)
+![3D City View] (docs\screenshots\city-view.png)
 
 ### Analytics Dashboard
-![Analytics Dashboard]  (C:\Users\HP\Desktop\code-city\docs\screenshots\Analytics Dashboard.png)
+![Analytics Dashboard] (docs\screenshots\Analytics Dashboard.png)
 
 ### Architecture Visualization
-![Architecture View](docs/screenshots/architecture.png)
+![Architecture View] (docs\screenshots\architecture.png)
 
-### File Explorer
-![File Explorer](docs/screenshots/file-explorer.png)
 
-## 🎬 Project Demo
-
-Watch the video demonstration to see how Code City analyzes a GitHub repository and transforms it into an interactive 3D environment.
-
-[▶ Watch Code City Demo on YouTube](YOUR_YOUTUBE_VIDEO_LINK)
 
 ## ⚙️ Getting Started
 
