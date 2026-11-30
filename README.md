@@ -8,7 +8,7 @@ Each file is represented as a building, folders form districts, and dependencies
 
 ## 🚀 Project Preview
 
-![Code City Preview](docs\screenshots/homepage.png)
+![Code City Preview] (./docs/screenshots/city-view.png)
 
 ## ✨ Key Features
 
