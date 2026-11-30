@@ -6,6 +6,7 @@ Code City is an interactive 3D codebase visualizer that transforms GitHub reposi
 
 Each file is represented as a building, folders form districts, and dependencies appear as connected roads. The goal is to make understanding unfamiliar codebases more intuitive, visual, and engaging.
 
+
 ## ✨ Key Features
 
 - **3D Codebase Visualization:** Converts repository files and folders into an interactive 3D city.
@@ -43,14 +44,13 @@ Here are some screenshots showcasing different parts of Code City.
 ![Architecture Visualization](./docs/screenshots/S4.png)
 
 ### 3D City View
-![3D City View] (./docs/screenshots/city-view.png)
+![3D City View](./docs/screenshots/city-view.png)
 
 ### Analytics Dashboard
-![Analytics Dashboard]  (./docs/screenshots/Analytics Dashboard.png)
+![Analytics Dashboard](./docs/screenshots/Analytics%20Dashboard.png)
 
 ### Architecture Visualization
-![Architecture View] (./docs/screenshotsarchitecture.png)
-
+![Architecture Visualization](./docs/screenshots/architecture.png)
 
 
 ## ⚙️ Getting Started
